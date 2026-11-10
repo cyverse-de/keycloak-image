@@ -1,3 +1,12 @@
+Keycloak Image
+===============
+
+Builds the DE's Keycloak container image (`harbor.cyverse.org/de/keycloak`).
+`just build` first builds the `ai-sandbox-authenticator` jar from the sibling
+`../ai-sandbox-authenticator` checkout and copies its `ai-sandbox` login
+theme into `themes/`, then builds the image; `just push` pushes it. See that
+repo's README for what the authenticator does and its config properties.
+
 Creating Themes
 ===============
 
